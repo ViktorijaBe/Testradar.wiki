@@ -79,4 +79,103 @@ Das große Ziel ist, diesen zu einem Crawler weiter zu entwickeln, der später u
 
 Während der Entwicklung sind sowohl inhaltliche, als auch programmiertechnische Programme aufgetaucht.
 
-
+<style type="text/css">
+.tg  {border-collapse:collapse;border-spacing:0;}
+.tg td{font-family:Arial, sans-serif;font-size:14px;padding:10px 5px;border-style:solid;border-width:1px;overflow:hidden;word-break:normal;}
+.tg th{font-family:Arial, sans-serif;font-size:14px;font-weight:normal;padding:10px 5px;border-style:solid;border-width:1px;overflow:hidden;word-break:normal;}
+.tg .tg-s6z2{text-align:center}
+.tg .tg-asmn{font-weight:bold;font-size:18px;text-align:center}
+.tg .tg-30rh{font-style:italic;text-align:center}
+</style>
+<table class="tg">
+  <tr>
+    <th class="tg-asmn">Quelle</th>
+    <th class="tg-asmn">inhaltlich</th>
+    <th class="tg-asmn">programmiertechnisch</th>
+    <th class="tg-asmn">möglicher Lösungsansatz</th>
+  </tr>
+  <tr>
+    <td class="tg-30rh">BMBF</td>
+    <td class="tg-s6z2">-</td>
+    <td class="tg-s6z2">-</td>
+    <td class="tg-s6z2">-</td>
+  </tr>
+  <tr>
+    <td class="tg-30rh">BMWi</td>
+    <td class="tg-s6z2">-</td>
+    <td class="tg-s6z2">• Behörde<br>und Frist haben selbe Bezeichnung</td>
+    <td class="tg-s6z2">• vllt über CSS-Path versuchen</td>
+  </tr>
+  <tr>
+    <td class="tg-30rh">BMUB</td>
+    <td class="tg-s6z2">-</td>
+    <td class="tg-s6z2">• keine aktuellen Ausschreibungen, also auch,keine Programmierung erstmal möglich</td>
+    <td class="tg-s6z2">-</td>
+  </tr>
+  <tr>
+    <td class="tg-30rh">BBSR</td>
+    <td class="tg-s6z2">-</td>
+    <td class="tg-s6z2">• keine class-Attribute<br>• einzelne Elemente in &lt;tr&gt;</td>
+    <td class="tg-s6z2">• Tabelle komplett abbilden lassen</td>
+  </tr>
+  <tr>
+    <td class="tg-30rh">PtJ</td>
+    <td class="tg-s6z2">-</td>
+    <td class="tg-s6z2">-</td>
+    <td class="tg-s6z2">-</td>
+  </tr>
+  <tr>
+    <td class="tg-30rh">VDE/VDI</td>
+    <td class="tg-s6z2">-</td>
+    <td class="tg-s6z2">-</td>
+    <td class="tg-s6z2">-</td>
+  </tr>
+  <tr>
+    <td class="tg-30rh">NKS Verkehr</td>
+    <td class="tg-s6z2">• News, nicht nur Ausschreibungen <br>• nur ein Bericht bei News(weiß nicht, ob aktuell oder immer)</td>
+    <td class="tg-s6z2">• Klassen haben dieselbe Bezeichnug</td>
+    <td class="tg-s6z2">• vllt über CSS-Path versuchen</td>
+  </tr>
+  <tr>
+    <td class="tg-30rh">NKS Umwelt</td>
+    <td class="tg-s6z2">• Verweis<br>auf Horizon 2020, wäre doppelte Arbeit</td>
+    <td class="tg-s6z2">-</td>
+    <td class="tg-s6z2">-</td>
+  </tr>
+  <tr>
+    <td class="tg-30rh">NKS Energie</td>
+    <td class="tg-s6z2">• Verweis<br>auf Horizon 2020, wäre doppelte Arbeit</td>
+    <td class="tg-s6z2">-</td>
+    <td class="tg-s6z2">-</td>
+  </tr>
+  <tr>
+    <td class="tg-30rh">Horizon 2020</td>
+    <td class="tg-s6z2">• Unterpunkt von Research &amp; Innovation, wiederholte Arbeit</td>
+    <td class="tg-s6z2">-</td>
+    <td class="tg-s6z2">-</td>
+  </tr>
+  <tr>
+    <td class="tg-30rh">Förderdatenbank</td>
+    <td class="tg-s6z2">• Filter müssen gesetzt werden</td>
+    <td class="tg-s6z2">• durch Filtersetzung keine Veränderung des Links</td>
+    <td class="tg-s6z2">• Programm,<br>welches Filter setzen kann modellieren</td>
+  </tr>
+  <tr>
+    <td class="tg-30rh">eMo</td>
+    <td class="tg-s6z2">-</td>
+    <td class="tg-s6z2">• jede Abteilung auf der Seite gleich benannt<br>• jedes Textelement auch gleich benannt</td>
+    <td class="tg-s6z2">• evtl ein Programm, welches die Elemente differenzieren kann</td>
+  </tr>
+  <tr>
+    <td class="tg-30rh">Research &amp; Innovation</td>
+    <td class="tg-s6z2">• mehrere Tabellenseiten</td>
+    <td class="tg-s6z2">• durch Anklicken einer anderen Tabellenseite keine Änderung des Links</td>
+    <td class="tg-s6z2">• evtl ein Programm, welches die Seiten anklicken kann</td>
+  </tr>
+  <tr>
+    <td class="tg-30rh">IBB</td>
+    <td class="tg-s6z2">• Filtersetzung bei Ausschreibungen zwingend<br>notwendig<br>• untere<br>Bereich hat nicht wirklich Förderinformationen</td>
+    <td class="tg-s6z2">-</td>
+    <td class="tg-s6z2">• Modellierung eines Programms mit Filtersetzung</td>
+  </tr>
+</table>
