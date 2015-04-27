@@ -179,3 +179,6 @@ Während der Entwicklung sind sowohl inhaltliche, als auch programmiertechnische
     <td class="tg-s6z2">• Modellierung eines Programms mit Filtersetzung</td>
   </tr>
 </table>
+
+
+Das Projekt wurde nicht beendet.
