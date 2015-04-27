@@ -4,6 +4,9 @@ Der Förderradar ist ein Scraper auf Ruby-Basis, der bestimmte Seiten nach Förd
 
 Das große Ziel ist, diesen zu einem Crawler weiter zu entwickeln, der später unter Verwendung bestimmter Keywords selbstständige Entscheidungen treffen kann, ob eine Förderausschreibung für das Unternehmen relevant ist oder nicht.
 
+
+
+
 ## Vorgegebene Quellen
 
 <style type="text/css">
@@ -74,6 +77,16 @@ Das große Ziel ist, diesen zu einem Crawler weiter zu entwickeln, der später u
     <td class="tg-031e">http://www.ibb.de/Foerderangebote.aspx</td>
   </tr>
 </table>
+
+
+
+## Arbeitsansatz
+
+Anfangs habe ich versucht den Förderradar mit dem Ruby-Gem Wombat zu entwickeln. Nach den ersten Versuchen in einer Testumgebung wurde schnell klar, dass es kein richtiger Ansatz für den Förderradar ist. Die Ergebnisse wurden alle in einer Zeile ausgeben, die man auch nicht formatieren konnte.
+
+Bei einem weiteren Versuch den Förderradar zu programmieren habe ich mich für das Ruby-Gem Nokogiri entschieden. Die eigens definierte Ausgabe von Nokogiri ist besser, jedoch sind die Quellseiten so formatiert, dass mann sich keine einheitliche Ergebnisse ausliefern lassen kann.
+
+
 
 ## Probleme bei der Entwicklung
 
