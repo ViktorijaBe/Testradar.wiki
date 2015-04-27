@@ -77,7 +77,7 @@ Das große Ziel ist, diesen zu einem Crawler weiter zu entwickeln, der später u
 
 ## Probleme bei der Entwicklung
 
-Während der Entwicklung sind sowohl inhaltliche, als auch programmiertechnische Programme aufgetaucht.
+Während der Entwicklung sind sowohl inhaltliche, als auch programmiertechnische Probleme aufgetaucht.
 
 <style type="text/css">
 .tg  {border-collapse:collapse;border-spacing:0;}
