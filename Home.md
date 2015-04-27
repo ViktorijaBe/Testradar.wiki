@@ -181,4 +181,7 @@ Während der Entwicklung sind sowohl inhaltliche, als auch programmiertechnische
 </table>
 
 
-Das Projekt wurde nicht beendet.
+
+
+
+**Das Projekt wurde nicht beendet.**
